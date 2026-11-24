@@ -11972,7 +11972,25 @@
 			<Color x="0" y="1">GREEN</Color>
 			<Color x="1" y="1">BLUE</Color>
 		</CFA>
-		<Crop x="0" y="0" width="3880" height="2604"/>
+		<Crop x="0" y="0" width="-40" height="-8"/>
+		<Sensor black="0" white="4095"/>
+		<ColorMatrices>
+			<ColorMatrix planes="3">
+				<ColorMatrixRow plane="0">9186 -2678 -907</ColorMatrixRow>
+				<ColorMatrixRow plane="1">-8693 16517 2260</ColorMatrixRow>
+				<ColorMatrixRow plane="2">-1129 1094 8524</ColorMatrixRow>
+			</ColorMatrix>
+		</ColorMatrices>
+	</Camera>
+	<Camera make="PENTAX" model="PENTAX K200D">
+		<ID make="Pentax" model="K200D">Pentax K200D</ID>
+		<CFA width="2" height="2">
+			<Color x="0" y="0">RED</Color>
+			<Color x="1" y="0">GREEN</Color>
+			<Color x="0" y="1">GREEN</Color>
+			<Color x="1" y="1">BLUE</Color>
+		</CFA>
+		<Crop x="0" y="0" width="-40" height="-8"/>
 		<Sensor black="0" white="4095"/>
 		<ColorMatrices>
 			<ColorMatrix planes="3">
@@ -12026,7 +12044,7 @@
 			<Color x="0" y="1">GREEN</Color>
 			<Color x="1" y="1">BLUE</Color>
 		</CFA>
-		<Crop x="58" y="30" width="0" height="-14"/>
+		<Crop x="58" y="28" width="0" height="-12"/>
 		<Sensor black="64" white="16319"/>
 		<ColorMatrices>
 			<ColorMatrix planes="3">
@@ -12230,7 +12248,7 @@
 			<Color x="0" y="1">GREEN</Color>
 			<Color x="1" y="1">BLUE</Color>
 		</CFA>
-		<Crop x="0" y="0" width="3900" height="2616"/>
+		<Crop x="0" y="0" width="-40" height="-8"/>
 		<Sensor black="0" white="4095"/>
 		<ColorMatrices>
 			<ColorMatrix planes="3">
@@ -12287,7 +12305,7 @@
 			<Color x="0" y="1">GREEN</Color>
 			<Color x="1" y="1">BLUE</Color>
 		</CFA>
-		<Crop x="62" y="30" width="0" height="-14"/>
+		<Crop x="58" y="28" width="0" height="-12"/>
 		<Sensor black="64" white="16319"/>
 		<ColorMatrices>
 			<ColorMatrix planes="3">
@@ -12315,24 +12333,6 @@
 			</ColorMatrix>
 		</ColorMatrices>
 	</Camera>
-	<Camera make="PENTAX" model="PENTAX K200D">
-		<ID make="Pentax" model="K200D">Pentax K200D</ID>
-		<CFA width="2" height="2">
-			<Color x="0" y="0">RED</Color>
-			<Color x="1" y="0">GREEN</Color>
-			<Color x="0" y="1">GREEN</Color>
-			<Color x="1" y="1">BLUE</Color>
-		</CFA>
-		<Crop x="0" y="0" width="-42" height="-10"/>
-		<Sensor black="0" white="4095"/>
-		<ColorMatrices>
-			<ColorMatrix planes="3">
-				<ColorMatrixRow plane="0">9186 -2678 -907</ColorMatrixRow>
-				<ColorMatrixRow plane="1">-8693 16517 2260</ColorMatrixRow>
-				<ColorMatrixRow plane="2">-1129 1094 8524</ColorMatrixRow>
-			</ColorMatrix>
-		</ColorMatrices>
-	</Camera>
 	<Camera make="PENTAX" model="PENTAX K2000">
 		<ID make="Pentax" model="K2000">Pentax K2000</ID>
 		<CFA width="2" height="2">
@@ -12341,7 +12341,7 @@
 			<Color x="0" y="1">GREEN</Color>
 			<Color x="1" y="1">BLUE</Color>
 		</CFA>
-		<Crop x="0" y="0" width="3900" height="2616"/>
+		<Crop x="0" y="0" width="-40" height="-8"/>
 		<Sensor black="0" white="4095"/>
 		<ColorMatrices>
 			<ColorMatrix planes="3">
