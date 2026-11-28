@@ -18213,7 +18213,7 @@
 			<Color x="0" y="1">GREEN</Color>
 			<Color x="1" y="1">BLUE</Color>
 		</CFA>
-		<Crop x="56" y="104" width="-56" height="0"/>
+		<Crop x="48" y="96" width="-46" height="0"/>
 		<Sensor black="256" white="62914"/>
 		<Aliases>
 			<Alias id="CFV-50c">Hasselblad CFV-50c</Alias>
@@ -18230,9 +18230,9 @@
 		</Aliases>
 		<ColorMatrices>
 			<ColorMatrix planes="3">
-				<ColorMatrixRow plane="0">4932 -835 141</ColorMatrixRow>
-				<ColorMatrixRow plane="1">-4878 11868 3437</ColorMatrixRow>
-				<ColorMatrixRow plane="2">-1138 1961 7067</ColorMatrixRow>
+				<ColorMatrixRow plane="0">5002 -878 111</ColorMatrixRow>
+				<ColorMatrixRow plane="1">-4856 11929 3338</ColorMatrixRow>
+				<ColorMatrixRow plane="2">-1183 2041 7022</ColorMatrixRow>
 			</ColorMatrix>
 		</ColorMatrices>
 	</Camera>
